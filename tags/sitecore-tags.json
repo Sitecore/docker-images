@@ -30811,9 +30811,9 @@
                      },
                      {
                          "Tag":  "9.0",
-                         "Digest":  "sha256:abad17a7ceac4d27590cf78098ddc6112eff83276a9bdbd6ad13d086d2ccbfb1",
+                         "Digest":  "sha256:2130f85cad9d050f45928e69730531bbf42d63dab3450c8e30c1b18befd07c95",
                          "CreatedTime":  "09/07/2026 07:08:33",
-                         "LastUpdateTime":  "11/05/2026 07:35:47",
+                         "LastUpdateTime":  "12/12/2026 01:53:00",
                          "OSVersion":  "N/A",
                          "TargetOS":  "ltsc2022, ltsc2025",
                          "Architecture":  "amd64",
@@ -30821,29 +30821,29 @@
                      },
                      {
                          "Tag":  "9.0-ltsc2022",
-                         "Digest":  "sha256:6fe234a19ca211defa963547642d6138ecd4dbe14ae6713553a24777180b29bd",
+                         "Digest":  "sha256:911455672681700b4fcdbfb5180f948c623838dd8c7036ac87676f2d306ca096",
                          "CreatedTime":  "09/07/2026 07:06:05",
-                         "LastUpdateTime":  "11/05/2026 07:30:52",
-                         "OSVersion":  "10.0.20348.5773",
+                         "LastUpdateTime":  "12/12/2026 01:50:20",
+                         "OSVersion":  "10.0.20348.6019",
                          "TargetOS":  "ltsc2022",
                          "Architecture":  "amd64",
                          "OS":  "windows"
                      },
                      {
                          "Tag":  "9.0-ltsc2025",
-                         "Digest":  "sha256:baf8fd06225e13a98847404ca0eae54b9d676e7c399a7a11af53e9d5420ac1a9",
+                         "Digest":  "sha256:d6e503fbfe96d04c846b436b6a886dec22f479348d8bcb80714735c0353e34e0",
                          "CreatedTime":  "09/07/2026 07:06:56",
-                         "LastUpdateTime":  "11/05/2026 07:30:55",
-                         "OSVersion":  "10.0.26100.33674",
+                         "LastUpdateTime":  "12/12/2026 01:51:33",
+                         "OSVersion":  "10.0.26100.34034",
                          "TargetOS":  "ltsc2025",
                          "Architecture":  "amd64",
                          "OS":  "windows"
                      },
                      {
                          "Tag":  "9.0.4",
-                         "Digest":  "sha256:abad17a7ceac4d27590cf78098ddc6112eff83276a9bdbd6ad13d086d2ccbfb1",
+                         "Digest":  "sha256:2130f85cad9d050f45928e69730531bbf42d63dab3450c8e30c1b18befd07c95",
                          "CreatedTime":  "09/07/2026 07:08:28",
-                         "LastUpdateTime":  "11/05/2026 07:35:43",
+                         "LastUpdateTime":  "12/12/2026 01:52:56",
                          "OSVersion":  "N/A",
                          "TargetOS":  "ltsc2022, ltsc2025",
                          "Architecture":  "amd64",
@@ -30851,20 +30851,20 @@
                      },
                      {
                          "Tag":  "9.0.4-ltsc2022",
-                         "Digest":  "sha256:6fe234a19ca211defa963547642d6138ecd4dbe14ae6713553a24777180b29bd",
+                         "Digest":  "sha256:911455672681700b4fcdbfb5180f948c623838dd8c7036ac87676f2d306ca096",
                          "CreatedTime":  "09/07/2026 07:05:55",
-                         "LastUpdateTime":  "11/05/2026 07:30:31",
-                         "OSVersion":  "10.0.20348.5773",
+                         "LastUpdateTime":  "12/12/2026 01:50:05",
+                         "OSVersion":  "10.0.20348.6019",
                          "TargetOS":  "ltsc2022",
                          "Architecture":  "amd64",
                          "OS":  "windows"
                      },
                      {
                          "Tag":  "9.0.4-ltsc2025",
-                         "Digest":  "sha256:baf8fd06225e13a98847404ca0eae54b9d676e7c399a7a11af53e9d5420ac1a9",
+                         "Digest":  "sha256:d6e503fbfe96d04c846b436b6a886dec22f479348d8bcb80714735c0353e34e0",
                          "CreatedTime":  "09/07/2026 07:06:45",
-                         "LastUpdateTime":  "11/05/2026 07:30:34",
-                         "OSVersion":  "10.0.26100.33674",
+                         "LastUpdateTime":  "12/12/2026 01:51:14",
+                         "OSVersion":  "10.0.26100.34034",
                          "TargetOS":  "ltsc2025",
                          "Architecture":  "amd64",
                          "OS":  "windows"
@@ -30905,6 +30905,26 @@
                          "CreatedTime":  "11/05/2026 07:30:18",
                          "LastUpdateTime":  "11/05/2026 07:30:18",
                          "OSVersion":  "10.0.20348.5773",
+                         "TargetOS":  "ltsc2022",
+                         "Architecture":  "amd64",
+                         "OS":  "windows"
+                     },
+                     {
+                         "Tag":  "9.0.4.743-10.0.26100.34034-ltsc2025",
+                         "Digest":  "sha256:d6e503fbfe96d04c846b436b6a886dec22f479348d8bcb80714735c0353e34e0",
+                         "CreatedTime":  "12/12/2026 01:50:16",
+                         "LastUpdateTime":  "12/12/2026 01:50:16",
+                         "OSVersion":  "10.0.26100.34034",
+                         "TargetOS":  "ltsc2025",
+                         "Architecture":  "amd64",
+                         "OS":  "windows"
+                     },
+                     {
+                         "Tag":  "9.0.4.756-10.0.20348.6019-ltsc2022",
+                         "Digest":  "sha256:911455672681700b4fcdbfb5180f948c623838dd8c7036ac87676f2d306ca096",
+                         "CreatedTime":  "12/12/2026 01:49:42",
+                         "LastUpdateTime":  "12/12/2026 01:49:42",
+                         "OSVersion":  "10.0.20348.6019",
                          "TargetOS":  "ltsc2022",
                          "Architecture":  "amd64",
                          "OS":  "windows"
@@ -48365,9 +48385,9 @@
                      },
                      {
                          "Tag":  "9",
-                         "Digest":  "sha256:ffeba3ee0e6dfd84b24856259ef6b46c8bf7f8b26490b0017bf41fecc6a5408b",
+                         "Digest":  "sha256:2da467475d759f94c6d72c74d63e6bde9231219df6d4c2e194eef9e0cc619349",
                          "CreatedTime":  "09/09/2026 07:56:29",
-                         "LastUpdateTime":  "12/01/2026 03:12:08",
+                         "LastUpdateTime":  "12/12/2026 01:19:12",
                          "OSVersion":  "N/A",
                          "TargetOS":  "ltsc2022, ltsc2025",
                          "Architecture":  "amd64",
@@ -48375,29 +48395,29 @@
                      },
                      {
                          "Tag":  "9-ltsc2022",
-                         "Digest":  "sha256:51ea25763b29f9af14ac9aaf2b9bea5d121df7ee38d3ad7c6362dad7c1cda452",
+                         "Digest":  "sha256:27a94cb8a0d326458f0c155556873d8bf48e7a678202d9b4cd022e11319b6070",
                          "CreatedTime":  "09/09/2026 07:55:06",
-                         "LastUpdateTime":  "12/01/2026 03:00:18",
-                         "OSVersion":  "10.0.20348.5873",
+                         "LastUpdateTime":  "12/12/2026 01:17:10",
+                         "OSVersion":  "10.0.20348.6019",
                          "TargetOS":  "ltsc2022",
                          "Architecture":  "amd64",
                          "OS":  "windows"
                      },
                      {
                          "Tag":  "9-ltsc2025",
-                         "Digest":  "sha256:40902e4f89cda8ece9d870b73a7941a0bae66f492efd3effc41d0ecd1f1dc330",
+                         "Digest":  "sha256:6eb18c88fd9798dc1a08eac6e19b86a76851cfbb4cd3dd264a65f07b962114bd",
                          "CreatedTime":  "09/09/2026 07:54:04",
-                         "LastUpdateTime":  "12/01/2026 02:59:49",
-                         "OSVersion":  "10.0.26100.33828",
+                         "LastUpdateTime":  "12/12/2026 01:17:59",
+                         "OSVersion":  "10.0.26100.34034",
                          "TargetOS":  "ltsc2025",
                          "Architecture":  "amd64",
                          "OS":  "windows"
                      },
                      {
                          "Tag":  "9.0",
-                         "Digest":  "sha256:ffeba3ee0e6dfd84b24856259ef6b46c8bf7f8b26490b0017bf41fecc6a5408b",
+                         "Digest":  "sha256:2da467475d759f94c6d72c74d63e6bde9231219df6d4c2e194eef9e0cc619349",
                          "CreatedTime":  "08/05/2026 05:39:00",
-                         "LastUpdateTime":  "12/01/2026 03:12:12",
+                         "LastUpdateTime":  "12/12/2026 01:19:15",
                          "OSVersion":  "N/A",
                          "TargetOS":  "ltsc2022, ltsc2025",
                          "Architecture":  "amd64",
@@ -48405,29 +48425,29 @@
                      },
                      {
                          "Tag":  "9.0-ltsc2022",
-                         "Digest":  "sha256:51ea25763b29f9af14ac9aaf2b9bea5d121df7ee38d3ad7c6362dad7c1cda452",
+                         "Digest":  "sha256:27a94cb8a0d326458f0c155556873d8bf48e7a678202d9b4cd022e11319b6070",
                          "CreatedTime":  "08/05/2026 04:28:31",
-                         "LastUpdateTime":  "12/01/2026 03:00:06",
-                         "OSVersion":  "10.0.20348.5873",
+                         "LastUpdateTime":  "12/12/2026 01:16:56",
+                         "OSVersion":  "10.0.20348.6019",
                          "TargetOS":  "ltsc2022",
                          "Architecture":  "amd64",
                          "OS":  "windows"
                      },
                      {
                          "Tag":  "9.0-ltsc2025",
-                         "Digest":  "sha256:40902e4f89cda8ece9d870b73a7941a0bae66f492efd3effc41d0ecd1f1dc330",
+                         "Digest":  "sha256:6eb18c88fd9798dc1a08eac6e19b86a76851cfbb4cd3dd264a65f07b962114bd",
                          "CreatedTime":  "08/05/2026 04:33:01",
-                         "LastUpdateTime":  "12/01/2026 02:59:38",
-                         "OSVersion":  "10.0.26100.33828",
+                         "LastUpdateTime":  "12/12/2026 01:17:44",
+                         "OSVersion":  "10.0.26100.34034",
                          "TargetOS":  "ltsc2025",
                          "Architecture":  "amd64",
                          "OS":  "windows"
                      },
                      {
                          "Tag":  "9.0.7",
-                         "Digest":  "sha256:ffeba3ee0e6dfd84b24856259ef6b46c8bf7f8b26490b0017bf41fecc6a5408b",
+                         "Digest":  "sha256:2da467475d759f94c6d72c74d63e6bde9231219df6d4c2e194eef9e0cc619349",
                          "CreatedTime":  "08/05/2026 05:39:46",
-                         "LastUpdateTime":  "12/01/2026 03:12:16",
+                         "LastUpdateTime":  "12/12/2026 01:19:19",
                          "OSVersion":  "N/A",
                          "TargetOS":  "ltsc2022, ltsc2025",
                          "Architecture":  "amd64",
@@ -48435,20 +48455,20 @@
                      },
                      {
                          "Tag":  "9.0.7-ltsc2022",
-                         "Digest":  "sha256:51ea25763b29f9af14ac9aaf2b9bea5d121df7ee38d3ad7c6362dad7c1cda452",
+                         "Digest":  "sha256:27a94cb8a0d326458f0c155556873d8bf48e7a678202d9b4cd022e11319b6070",
                          "CreatedTime":  "08/05/2026 04:28:14",
-                         "LastUpdateTime":  "12/01/2026 02:59:55",
-                         "OSVersion":  "10.0.20348.5873",
+                         "LastUpdateTime":  "12/12/2026 01:16:41",
+                         "OSVersion":  "10.0.20348.6019",
                          "TargetOS":  "ltsc2022",
                          "Architecture":  "amd64",
                          "OS":  "windows"
                      },
                      {
                          "Tag":  "9.0.7-ltsc2025",
-                         "Digest":  "sha256:40902e4f89cda8ece9d870b73a7941a0bae66f492efd3effc41d0ecd1f1dc330",
+                         "Digest":  "sha256:6eb18c88fd9798dc1a08eac6e19b86a76851cfbb4cd3dd264a65f07b962114bd",
                          "CreatedTime":  "08/05/2026 04:32:44",
-                         "LastUpdateTime":  "12/01/2026 02:59:27",
-                         "OSVersion":  "10.0.26100.33828",
+                         "LastUpdateTime":  "12/12/2026 01:17:30",
+                         "OSVersion":  "10.0.26100.34034",
                          "TargetOS":  "ltsc2025",
                          "Architecture":  "amd64",
                          "OS":  "windows"
@@ -48554,6 +48574,16 @@
                          "OS":  "windows"
                      },
                      {
+                         "Tag":  "9.0.7.492-10.0.26100.34034-ltsc2025",
+                         "Digest":  "sha256:6eb18c88fd9798dc1a08eac6e19b86a76851cfbb4cd3dd264a65f07b962114bd",
+                         "CreatedTime":  "12/12/2026 01:17:12",
+                         "LastUpdateTime":  "12/12/2026 01:17:12",
+                         "OSVersion":  "10.0.26100.34034",
+                         "TargetOS":  "ltsc2025",
+                         "Architecture":  "amd64",
+                         "OS":  "windows"
+                     },
+                     {
                          "Tag":  "9.0.7.494-10.0.20348.5773-ltsc2022",
                          "Digest":  "sha256:1c5545c2a88050defed08dde0fe99fbf832f6767eeab058538f0fe44c4465cdb",
                          "CreatedTime":  "10/30/2026 10:52:58",
@@ -48569,6 +48599,16 @@
                          "CreatedTime":  "12/01/2026 02:59:45",
                          "LastUpdateTime":  "12/01/2026 02:59:45",
                          "OSVersion":  "10.0.20348.5873",
+                         "TargetOS":  "ltsc2022",
+                         "Architecture":  "amd64",
+                         "OS":  "windows"
+                     },
+                     {
+                         "Tag":  "9.0.7.513-10.0.20348.6019-ltsc2022",
+                         "Digest":  "sha256:27a94cb8a0d326458f0c155556873d8bf48e7a678202d9b4cd022e11319b6070",
+                         "CreatedTime":  "12/12/2026 01:16:29",
+                         "LastUpdateTime":  "12/12/2026 01:16:29",
+                         "OSVersion":  "10.0.20348.6019",
                          "TargetOS":  "ltsc2022",
                          "Architecture":  "amd64",
                          "OS":  "windows"
@@ -48591,10 +48631,10 @@
                      },
                      {
                          "Tag":  "10.0-ltsc2019",
-                         "Digest":  "sha256:be4f93dc6ebcd6214187212c073b533bf6c1bc0a0cea4553fdeaca6d9ce8303b",
+                         "Digest":  "sha256:d7f309e04ab95d0f415868268b6951c368107e8e7c61b5de91adc0eb6f67f2b5",
                          "CreatedTime":  "12/15/2020 10:44:50",
-                         "LastUpdateTime":  "12/10/2026 14:22:56",
-                         "OSVersion":  "10.0.17763.9623",
+                         "LastUpdateTime":  "12/12/2026 01:18:20",
+                         "OSVersion":  "10.0.17763.9625",
                          "TargetOS":  "ltsc2019",
                          "Architecture":  "amd64",
                          "OS":  "windows"
@@ -48771,10 +48811,10 @@
                      },
                      {
                          "Tag":  "10.0.3-ltsc2019",
-                         "Digest":  "sha256:be4f93dc6ebcd6214187212c073b533bf6c1bc0a0cea4553fdeaca6d9ce8303b",
+                         "Digest":  "sha256:d7f309e04ab95d0f415868268b6951c368107e8e7c61b5de91adc0eb6f67f2b5",
                          "CreatedTime":  "10/07/2021 08:11:21",
-                         "LastUpdateTime":  "12/10/2026 14:22:43",
-                         "OSVersion":  "10.0.17763.9623",
+                         "LastUpdateTime":  "12/12/2026 01:18:03",
+                         "OSVersion":  "10.0.17763.9625",
                          "TargetOS":  "ltsc2019",
                          "Architecture":  "amd64",
                          "OS":  "windows"
@@ -49385,6 +49425,16 @@
                          "CreatedTime":  "12/10/2026 14:22:31",
                          "LastUpdateTime":  "12/10/2026 14:22:31",
                          "OSVersion":  "10.0.17763.9623",
+                         "TargetOS":  "ltsc2019",
+                         "Architecture":  "amd64",
+                         "OS":  "windows"
+                     },
+                     {
+                         "Tag":  "10.0.3.006577.3762-10.0.17763.9625-ltsc2019",
+                         "Digest":  "sha256:d7f309e04ab95d0f415868268b6951c368107e8e7c61b5de91adc0eb6f67f2b5",
+                         "CreatedTime":  "12/12/2026 01:17:49",
+                         "LastUpdateTime":  "12/12/2026 01:17:49",
+                         "OSVersion":  "10.0.17763.9625",
                          "TargetOS":  "ltsc2019",
                          "Architecture":  "amd64",
                          "OS":  "windows"
@@ -74127,10 +74177,10 @@
                      },
                      {
                          "Tag":  "10.0-ltsc2019",
-                         "Digest":  "sha256:a7dd9a05db39f992546fc8e6a9c3f62fe241107c8af9ee09c88711c4a6a08d72",
+                         "Digest":  "sha256:fe46457e5e969cf4ac96d0f61acf4a8e4f7d731af11e9ebbad949a5e8b41bf16",
                          "CreatedTime":  "12/15/2020 10:46:58",
-                         "LastUpdateTime":  "12/10/2026 14:24:07",
-                         "OSVersion":  "10.0.17763.9623",
+                         "LastUpdateTime":  "12/12/2026 01:19:11",
+                         "OSVersion":  "10.0.17763.9625",
                          "TargetOS":  "ltsc2019",
                          "Architecture":  "amd64",
                          "OS":  "windows"
@@ -74307,10 +74357,10 @@
                      },
                      {
                          "Tag":  "10.0.3-ltsc2019",
-                         "Digest":  "sha256:a7dd9a05db39f992546fc8e6a9c3f62fe241107c8af9ee09c88711c4a6a08d72",
+                         "Digest":  "sha256:fe46457e5e969cf4ac96d0f61acf4a8e4f7d731af11e9ebbad949a5e8b41bf16",
                          "CreatedTime":  "10/07/2021 08:12:24",
-                         "LastUpdateTime":  "12/10/2026 14:23:53",
-                         "OSVersion":  "10.0.17763.9623",
+                         "LastUpdateTime":  "12/12/2026 01:18:58",
+                         "OSVersion":  "10.0.17763.9625",
                          "TargetOS":  "ltsc2019",
                          "Architecture":  "amd64",
                          "OS":  "windows"
@@ -74921,6 +74971,16 @@
                          "CreatedTime":  "12/10/2026 14:23:37",
                          "LastUpdateTime":  "12/10/2026 14:23:37",
                          "OSVersion":  "10.0.17763.9623",
+                         "TargetOS":  "ltsc2019",
+                         "Architecture":  "amd64",
+                         "OS":  "windows"
+                     },
+                     {
+                         "Tag":  "10.0.3.006577.3762-10.0.17763.9625-ltsc2019",
+                         "Digest":  "sha256:fe46457e5e969cf4ac96d0f61acf4a8e4f7d731af11e9ebbad949a5e8b41bf16",
+                         "CreatedTime":  "12/12/2026 01:18:45",
+                         "LastUpdateTime":  "12/12/2026 01:18:45",
+                         "OSVersion":  "10.0.17763.9625",
                          "TargetOS":  "ltsc2019",
                          "Architecture":  "amd64",
                          "OS":  "windows"
@@ -96397,10 +96457,10 @@
                      },
                      {
                          "Tag":  "10.0-ltsc2019",
-                         "Digest":  "sha256:c5fd30ad4ac338872e0705bd4696dda73cefe15a957c42334f476bec72a3361d",
+                         "Digest":  "sha256:c6d9e5e7d9e917465c61e577657d89a7bad6fac4f6338e7a6334fbb9287d6b88",
                          "CreatedTime":  "12/15/2020 10:43:16",
-                         "LastUpdateTime":  "12/10/2026 14:22:01",
-                         "OSVersion":  "10.0.17763.9623",
+                         "LastUpdateTime":  "12/12/2026 01:17:15",
+                         "OSVersion":  "10.0.17763.9625",
                          "TargetOS":  "ltsc2019",
                          "Architecture":  "amd64",
                          "OS":  "windows"
@@ -96717,10 +96777,10 @@
                      },
                      {
                          "Tag":  "10.0.3-ltsc2019",
-                         "Digest":  "sha256:c5fd30ad4ac338872e0705bd4696dda73cefe15a957c42334f476bec72a3361d",
+                         "Digest":  "sha256:c6d9e5e7d9e917465c61e577657d89a7bad6fac4f6338e7a6334fbb9287d6b88",
                          "CreatedTime":  "10/07/2021 08:10:15",
-                         "LastUpdateTime":  "12/10/2026 14:21:48",
-                         "OSVersion":  "10.0.17763.9623",
+                         "LastUpdateTime":  "12/12/2026 01:16:56",
+                         "OSVersion":  "10.0.17763.9625",
                          "TargetOS":  "ltsc2019",
                          "Architecture":  "amd64",
                          "OS":  "windows"
@@ -97331,6 +97391,16 @@
                          "CreatedTime":  "12/10/2026 14:21:36",
                          "LastUpdateTime":  "12/10/2026 14:21:36",
                          "OSVersion":  "10.0.17763.9623",
+                         "TargetOS":  "ltsc2019",
+                         "Architecture":  "amd64",
+                         "OS":  "windows"
+                     },
+                     {
+                         "Tag":  "10.0.3.006577.3762-10.0.17763.9625-ltsc2019",
+                         "Digest":  "sha256:c6d9e5e7d9e917465c61e577657d89a7bad6fac4f6338e7a6334fbb9287d6b88",
+                         "CreatedTime":  "12/12/2026 01:16:43",
+                         "LastUpdateTime":  "12/12/2026 01:16:43",
+                         "OSVersion":  "10.0.17763.9625",
                          "TargetOS":  "ltsc2019",
                          "Architecture":  "amd64",
                          "OS":  "windows"
